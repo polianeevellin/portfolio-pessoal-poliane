@@ -1,0 +1,82 @@
+.corpo {
+  /* usado para definir as fontes, cores e o fundo */
+  font-family: sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #480cd4;}
+
+.principal{
+    /* Usado para definir a forma da escrita, a cor do fundo e a posição*/
+  font-family: cursive;
+font-style: italic;
+background-color: #270479;
+background-position: center;
+}
+
+.fixo{
+    /* Usado para fazer o designer o "menu fixo" */
+  background: #003366;
+  font-size: large;
+  font-family: cursive;
+  color: rgb(245, 239, 239);
+  padding: 15px;
+  text-align: center;
+}
+.escrita {
+  padding: 50px;
+  color:rgb(44, 8, 88);}
+
+.f1{
+   /* Usado para centralizar, tirar o espaçamento e a delimitação da lista não ordenada */
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  text-align: center;}
+
+.fixar1{
+  /* Usado para deixar uma distancia de um link de outro
+  e todos em linha,
+  assim como foi feito em 
+  todos os links
+    */
+  display: inline;
+  margin: 0 15px;}
+
+.fixar2{
+  display: inline;
+  margin: 0 15px;}
+
+.fixar3{
+  display: inline;
+  margin: 0 15px;}
+  
+.fixar4{
+  display: inline;
+  margin: 0 15px;}
+
+.link1{
+    /* Usado para o designer da cor e tirar o sublinhado dos links,
+    foi feito em todos os links */
+color: rgb(4, 88, 17);
+text-decoration: none}
+
+.link2{
+color: rgb(4, 88, 17);
+text-decoration: none;
+}
+
+.link3{
+color: rgb(4, 88, 17);
+text-decoration: none;
+}
+
+.link4{
+color: rgb(4, 88, 17);
+text-decoration: none;
+}
+
+.escreva{
+color: #095004;
+font-family: sans-serif;
+}
+    
